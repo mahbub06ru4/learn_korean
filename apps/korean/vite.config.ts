@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'node:path';
 
-// Served from the root of learn_korean.khoozo.com (GitHub Pages, custom domain). Hash routing is used,
+// Served from the root of skilldev_korean.khoozo.com (GitHub Pages, custom domain). Hash routing is used,
 // so no server-side fallback is needed.
 export default defineConfig({
   base: '/',
